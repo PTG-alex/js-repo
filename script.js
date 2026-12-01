@@ -2,62 +2,62 @@
         { 
         image1: 'https://www.ptglab.com/media/0gwiu0q1/12-days-2025-web-banner-day-1-resize-final.png',
         image2: 'https://www.ptglab.com/media/5ahhqi0l/12-days-2025-advent-day-1.png',
-        text: 'On the first day of Christmas, you get your very own Mini Labcoat Pin with Alice the Alpaca on it! Don’t wait, this offer is only available today, December 14th, while supplies last'
+        text: 'On the first day of Christmas, we’ve brewed up a special gift for you. Enter to win a custom Lab Coat Mug. Available today, December 14th, 2026 only.'
     },
     { 
         image1: 'https://www.ptglab.com/media/hctjm0uv/12-days-2025-web-banner-day-2-resize-final.png',
         image2: 'https://www.ptglab.com/media/aarnvgqj/12-days-2025-advent-day-2.png', 
-        text: 'On the second day of Christmas, a cozy prize is in sight. Win a portable projector to make every movie night just right. Available today only, December 15th, 2025.'
+        text: 'On the second day of Christmas, we’re fueling your holiday cheer. Make every morning brew-tiful with a new Nespresso Machine. This offer is available today, December 15th, 2026 only.'
     },
     { 
         image1: 'https://www.ptglab.com/media/54jozgd1/12-days-2025-web-banner-day-3-resize-final.png',
         image2: 'https://www.ptglab.com/media/sxvjdc1f/12-days-2025-advent-day-3.png',
-        text: 'On the third day of Christmas, we’re making spirits brighter. Enter now to win our Able AI sweater sticker. This offer is open today, December 16th, for a limited time and while supplies last.'
+        text: 'On the third day of Christmas, we’re making spirits brighter. Enter now to win our Able AI sweater sticker. This offer is open today, December 16th, 2026 for a limited time and while supplies last. '
     },
     { 
         image1: 'https://www.ptglab.com/media/i55kxgft/12-days-2025-web-banner-day-4-resize-final.png',
         image2: 'https://www.ptglab.com/media/uiznerms/12-days-2025-advent-day-4.png',
-        text: 'On the fourth day of Christmas, we’re fueling your holiday cheer. Make every morning brew-tiful with a new Nespresso Machine. This offer is available today, December 17th, only.' 
+        text: 'On the fourth day of Christmas, our secret prize is ready to hatch! Make every morning more special with your very own Hatch Alarm Clock. This offer is available today, December 17th, 2026 only. ' 
     },
     { 
         image1: 'https://www.ptglab.com/media/s2ynqd3x/12-days-2025-web-banner-day-5-resize-final.png',
         image2: 'https://www.ptglab.com/media/otjdcgxa/12-days-2025-advent-day-5.png',
-        text: 'On the fifth day of Christmas, we’ve brewed up a special gift for you. Enter to win a custom Lab Coat Mug. Available today, December 18th, only.'
+        text: 'On the fifth day of Christmas, holiday cheer has never been more clear! Enter to win a Mini Microscope. Available today, December 18th, 2026 while supplies last. '
     },
     { 
         image1: 'https://www.ptglab.com/media/weqmkcpi/12-days-2025-web-banner-day-6-resize-final.png',
         image2: 'https://www.ptglab.com/media/5kpdhwaj/12-days-2025-advent-day-6.png',
-        text: 'On the sixth day of Christmas, we’re zooming into the festivities. Enter to win a Mini Microscope. Available today, December 19th, while supplies last.'
+        text: 'On the sixth day of Christmas, it’s to recover from all of the amazing prizes we’ve already revealed! Enter to win a Therabody Massage Gun. Available today, December 19th, 2026 while supplies last. '
     },
     { 
         image1: 'https://www.ptglab.com/media/3h2fvhpo/12-days-2025-web-banner-day-7-resize-final.png',
         image2: 'https://www.ptglab.com/media/quzco4sb/12-days-2025-advent-day-7.png',
-        text: 'On the seventh day of Christmas, we’re turning up the cheer. Enter to win OpenFit Bone-Conducting Headphones. This offer is only available on December 20th, 2025.'
+        text: 'On the seventh day of Christmas, your benchtop is about to get a whole lot cooler. Enter to win a benchtop cooler while supplies last. This offer is only available on December 20th, 2026. '
     },
     { 
         image1: 'https://www.ptglab.com/media/mv3p5uhk/12-days-2025-web-banner-day-8-resize-final.png',
         image2: 'https://www.ptglab.com/media/phypxl1v/12-days-2025-advent-day-8.png',
-        text: 'On the eighth day of Christmas, enter to win a custom IF Blanket, the perfect way to stay warm this holiday season. Don’t wait, this offer is only available on December 21st, 2025.'
+        text: 'On the eighth day of Christmas, we’re giving away these lab inspired lego sets! Don’t wait, this offer is only available on December 21st, 2026. '
     },
     { 
         image1: 'https://www.ptglab.com/media/4mmlqllm/12-days-2025-web-banner-day-9-resize-final.png',
         image2: 'https://www.ptglab.com/media/p2shlq3i/12-days-2025-advent-day-9.png',
-        text: 'On the ninth day of Christmas, we’re treating your lab to lunch! Enter to win a team lunch and bring some festive cheer to the whole lab. This is only available December 22nd, 2025.'
+        text: 'On the ninth day of Christmas, we’re treating your lab to lunch! Enter to win a team lunch and bring some festive cheer to the whole lab. This is only available December 22nd, 2026. '
     },
     { 
         image1: 'https://www.ptglab.com/media/ge4ks2oq/12-days-2025-web-banner-day-10-resize-final.png',
         image2: 'https://www.ptglab.com/media/yxefuy4u/12-days-2025-advent-day-10.png',
-        text: 'On the tenth day of Christmas, we’ve got a gift that keeps you on time and on track, an Apple Watch!'
+        text: 'On the tenth day of Christmas, we’re helping keep your holiday organized with this Skylight Calendar! Entries are only available on December 23rd, 2026.'
     },
     { 
         image1: 'https://www.ptglab.com/media/df1bb0yh/12-days-2025-web-banner-day-11-resize-final.png',
         image2: 'https://www.ptglab.com/media/kx5gnx01/12-days-2025-advent-day-11.png',
-        text: 'On the eleventh day of Christmas, take your holiday spirits to new heights with a drone! This giveaway is only available on December 24th, 2025.'
+        text: 'On the eleventh day of Christmas, we cooked up an awesome raffle with a brand new air fryer! Entries for this raffle are only available on December 24th, 2026.'
     },
     { 
         image1: 'https://www.ptglab.com/media/glnio5jz/12-days-2025-web-banner-day-12-resize-final.png',
         image2: 'https://www.ptglab.com/media/geqntsow/12-days-2025-advent-day-12.png',
-        text: 'On the twelfth day of Christmas, we’re ending the season with a classic… a Home Alone Lego set!'
+        text: 'On the twelfth day of Christmas, what is more fitting than to give away a 12 Days of Christmas commemorative plate set! Entries to win this plate set are only available December 25th, 2026. Happy Holidays!'
     }
 ];
 
